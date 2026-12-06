@@ -1436,7 +1436,7 @@ ollama pull ${esc(s.model)}
 ollama pull ${esc(s.embed_model)}</pre>`}` : "…"}</div></div>
   <div class="set"><div><h3>${t("set.data")}</h3><p>${t("set.dataD")}</p></div><div class="row-g"><button class="btn danger" id="clearChats">${ic("trash")}${t("set.clearChats")}</button><button class="btn danger" id="clearLog">${ic("trash")}${t("set.clearLog")}</button></div></div>
   <div class="set"><div><h3>${t("set.about")}</h3><p>${t("set.aboutD")}</p></div><div><div class="steps4">${[1, 2, 3, 4].map((n) => `<div><b>${t("s" + n)}</b><p>${t("s" + n + "d")}</p></div>`).join("")}</div>
-    <p style="margin:16px 0 0;color:var(--ink-2);font-size:14px">${t("set.eval")}</p><p style="margin:10px 0 0;font-size:13px;color:var(--ink-3)">Dayanak v${status?.version || ""} · <a href="/docs">API</a> · <a href="https://github.com/numanak-b221210105/dayanak" target="_blank" rel="noopener">GitHub</a> · MIT</p></div></div>`;
+    <p style="margin:16px 0 0;color:var(--ink-2);font-size:14px">${t("set.eval")}</p><p style="margin:10px 0 0;font-size:13px;color:var(--ink-3)">Dayanak v${status?.version || ""} · <a href="/docs">API</a> · <a href="https://github.com/numan-ak/dayanak" target="_blank" rel="noopener">GitHub</a> · MIT</p></div></div>`;
   $$("[data-mode]").forEach((b) => (b.onclick = () => { settings.mode = b.dataset.mode; saveSettings(); renderSettings(); renderPickers(); }));
   $$("[data-theme]").forEach((b) => (b.onclick = () => { settings.theme = b.dataset.theme; saveSettings(); applyTheme(); renderSettings(); }));
   $$("[data-lang]").forEach((b) => (b.onclick = () => { lang = b.dataset.lang; store.set("lang", lang); applyI18n(); }));
