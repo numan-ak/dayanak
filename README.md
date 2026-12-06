@@ -1,6 +1,6 @@
 # Dayanak
 
-![CI](https://github.com/numanak-b221210105/dayanak/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/numan-ak/dayanak/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -10,7 +10,7 @@ Ask questions about your own PDFs, Word files and notes. Dayanak finds the relev
 
 > *Dayanak* is Turkish for "basis" or "grounds": the evidence a claim rests on.
 
-**▶ Try it: https://numanak-b221210105.github.io/dayanak/** (phone and desktop, installable, your documents stay on your device)
+**▶ Try it: https://numan-ak.github.io/dayanak/** (phone and desktop, installable, your documents stay on your device)
 
 ![Dayanak web UI](docs/screenshot.jpg)
 
@@ -119,7 +119,7 @@ The browser opens at **http://127.0.0.1:8100** once the server is ready. Click *
 <summary>Manual setup and CLI</summary>
 
 ```bash
-git clone https://github.com/numanak-b221210105/dayanak && cd dayanak
+git clone https://github.com/numan-ak/dayanak && cd dayanak
 python -m venv .venv
 .venv\Scripts\activate             # macOS/Linux: source .venv/bin/activate
 pip install -e ".[dev]"
@@ -210,6 +210,6 @@ Tests include a fake LLM that invents a number, omits a citation or cites a non-
 ## Author
 
 **Numan AK** · Computer Engineering, Sakarya University
-[GitHub](https://github.com/numanak-b221210105) · [LinkedIn](https://www.linkedin.com/in/numan-ak-b93555210)
+[GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak-b93555210)
 
 MIT License
