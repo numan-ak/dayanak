@@ -2,6 +2,8 @@
   "name": "Dayanak — Turkish RAG with citations",
   "short_name": "Dayanak",
   "description": "Ask your documents in Turkish and get answers with sentence-level citations, running fully in your browser.",
+  "meta_description": "Dayanak: PDF, Word ve notlarına Türkçe soru sor; her cümlesi kaynağa bağlı ve kaynakla doğrulanmış yanıt al. Belgelerin cihazında kalır. Answers from your documents, every sentence cited.",
+  "site_url": "https://numan-ak.github.io/dayanak/",
   "package": "dayanak",
   "module": "dayanak.api:app",
   "index": "src/dayanak/static/index.html",
