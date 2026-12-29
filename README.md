@@ -210,6 +210,6 @@ Tests include a fake LLM that invents a number, omits a citation or cites a non-
 ## Author
 
 **Numan AK** · Computer Engineering, Sakarya University
-[GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak)
+[numanak.com](https://numanak.com) · [GitHub](https://github.com/numan-ak) · [LinkedIn](https://www.linkedin.com/in/numan-ak) · [hello@numanak.com](mailto:hello@numanak.com)
 
 MIT License
