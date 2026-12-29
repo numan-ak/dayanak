@@ -10,7 +10,7 @@ Ask questions about your own PDFs, Word files and notes. Dayanak finds the relev
 
 > *Dayanak* is Turkish for "basis" or "grounds": the evidence a claim rests on.
 
-**▶ Try it: https://numan-ak.github.io/dayanak/** (phone and desktop, installable, your documents stay on your device)
+**▶ Try it: https://numanak.com/dayanak/** (phone and desktop, installable, your documents stay on your device)
 
 ![Dayanak web UI](docs/screenshot.jpg)
 
